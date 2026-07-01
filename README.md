@@ -1,5 +1,5 @@
 # 💫 About Me:
-i'm currently working on STQA Projects.<br>i'm looking to collaborate on Data Visualization, Backend server, APIs, Frontend.<br>i'm looking for help with Data Science.<br>i'm currently learning IOT, Software Management, Android development.<br>Will complete my B.Tech in 2026.
+i'm currently working as GTM Engineer @Jungleworks.<br>i'm working to Autoamte the Systems, Backend server, APIs, Frontend.<br>i'm looking for help with Data Science.<br>i'm currently learning IOT, Software Management, Android development.<br> B.Tech in 2026.
 
 
 ## 🌐 Socials:
