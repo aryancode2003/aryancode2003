@@ -1,5 +1,5 @@
 # 💫 About Me:
-i'm currently working as GTM Engineer @Jungleworks.<br>i'm working to Autoamte the Systems, Backend server, APIs, Frontend.<br>i'm looking for help with Data Science.<br>i'm currently learning IOT, Software Management, Android development.<br> B.Tech in 2026.
+i'm currently working as GTM Engineer @Jungleworks.<br>i'm working to Automate the Systems, Backend server, APIs, Frontend.<br>i'm looking for help with Data Science.<br>i'm currently learning IOT, Software Management, Android development.<br> B.Tech in 2026.
 
 
 ## 🌐 Socials:
